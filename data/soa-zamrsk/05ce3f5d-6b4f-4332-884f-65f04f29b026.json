@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "05ce3f5d-6b4f-4332-884f-65f04f29b026",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/05ce3f5d-6b4f-4332-884f-65f04f29b026",
+ "signature": "4970",
+ "parish": "Libuň",
+ "records": {
+  "Z": "1698–1773"
+ },
+ "scans": 183,
+ "places": [
+  "Libuň",
+  "Újezd pod Troskami",
+  "Ktová",
+  "Tachov",
+  "Troskovice"
+ ],
+ "place_codes": {
+  "Libuň": 83526,
+  "Újezd pod Troskami": 173860
+ },
+ "district": "Jičín",
+ "points": [
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1736,
+   "months": "IX",
+   "by": "JakubSedlmajer"
+  },
+  {
+   "scan": 150,
+   "type": "Z",
+   "year": 1768,
+   "months": "III–IV",
+   "by": "JakubSedlmajer"
+  },
+  {
+   "scan": 165,
+   "type": "Z",
+   "year": 1770,
+   "months": "V–VII",
+   "by": "JakubSedlmajer"
+  }
+ ],
+ "sources": [
+  {
+   "by": "JakubSedlmajer",
+   "date": "2026-12-19"
+  }
+ ]
+}

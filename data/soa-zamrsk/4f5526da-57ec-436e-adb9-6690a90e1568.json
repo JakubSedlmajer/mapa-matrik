@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "4f5526da-57ec-436e-adb9-6690a90e1568",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/4f5526da-57ec-436e-adb9-6690a90e1568",
+ "signature": "4968",
+ "parish": "Libuň",
+ "records": {
+  "O": "1770–1838"
+ },
+ "scans": 209,
+ "places": [
+  "Libuň",
+  "Újezd pod Troskami",
+  "Ktová",
+  "Tachov",
+  "Troskovice"
+ ],
+ "place_codes": {
+  "Libuň": 83526,
+  "Újezd pod Troskami": 173860
+ },
+ "district": "Jičín",
+ "points": [
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1770,
+   "months": "VIII",
+   "by": "JakubSedlmajer"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1778,
+   "months": "VIII",
+   "by": "JakubSedlmajer"
+  },
+  {
+   "scan": 119,
+   "type": "O",
+   "year": 1785,
+   "months": "V",
+   "place": "Ktová",
+   "by": "JakubSedlmajer"
+  },
+  {
+   "scan": 120,
+   "type": "O",
+   "year": 1786,
+   "months": "II",
+   "place": "Ktová",
+   "by": "JakubSedlmajer"
+  },
+  {
+   "scan": 125,
+   "type": "O",
+   "year": 1797,
+   "months": "VI",
+   "place": "Ktová",
+   "by": "JakubSedlmajer"
+  },
+  {
+   "scan": 131,
+   "type": "O",
+   "year": 1826,
+   "months": "VIII",
+   "place": "Ktová",
+   "by": "JakubSedlmajer"
+  }
+ ],
+ "sources": [
+  {
+   "by": "JakubSedlmajer",
+   "date": "2026-12-19"
+  }
+ ]
+}

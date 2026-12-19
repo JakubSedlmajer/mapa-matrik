@@ -1,0 +1,132 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "eb233388-d609-401e-96b8-a8a40f053279",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/eb233388-d609-401e-96b8-a8a40f053279",
+ "signature": "4962",
+ "parish": "Libuň",
+ "records": {
+  "N": "1680–1763",
+  "O": "1680–1769"
+ },
+ "scans": 457,
+ "places": [
+  "Libuň",
+  "Újezd pod Troskami",
+  "Ktová",
+  "Tachov",
+  "Troskovice"
+ ],
+ "place_codes": {
+  "Libuň": 83526,
+  "Újezd pod Troskami": 173860
+ },
+ "district": "Jičín",
+ "points": [
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1708,
+   "months": "II",
+   "by": "JakubSedlmajer"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1709,
+   "months": "X",
+   "by": "JakubSedlmajer"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1713,
+   "months": "IX",
+   "by": "JakubSedlmajer"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1720,
+   "months": "III",
+   "by": "JakubSedlmajer"
+  },
+  {
+   "scan": 188,
+   "type": "N",
+   "year": 1737,
+   "months": "X–XII",
+   "by": "JakubSedlmajer"
+  },
+  {
+   "scan": 198,
+   "type": "N",
+   "year": 1740,
+   "months": "IX",
+   "by": "JakubSedlmajer"
+  },
+  {
+   "scan": 208,
+   "type": "N",
+   "year": 1743,
+   "months": "VI",
+   "by": "JakubSedlmajer"
+  },
+  {
+   "scan": 216,
+   "type": "N",
+   "year": 1745,
+   "months": "XII",
+   "by": "JakubSedlmajer"
+  },
+  {
+   "scan": 225,
+   "type": "N",
+   "year": 1748,
+   "months": "VI",
+   "by": "JakubSedlmajer"
+  },
+  {
+   "scan": 331,
+   "type": "O",
+   "year": 1706,
+   "months": "X",
+   "by": "JakubSedlmajer"
+  },
+  {
+   "scan": 360,
+   "type": "O",
+   "year": 1736,
+   "months": "II",
+   "by": "JakubSedlmajer"
+  },
+  {
+   "scan": 361,
+   "type": "O",
+   "year": 1736,
+   "months": "XI",
+   "by": "JakubSedlmajer"
+  },
+  {
+   "scan": 396,
+   "type": "O",
+   "year": 1760,
+   "months": "VI",
+   "by": "JakubSedlmajer"
+  },
+  {
+   "scan": 409,
+   "type": "O",
+   "year": 1763,
+   "months": "X",
+   "by": "JakubSedlmajer"
+  }
+ ],
+ "sources": [
+  {
+   "by": "JakubSedlmajer",
+   "date": "2026-12-19"
+  }
+ ]
+}
